@@ -721,4 +721,4 @@ repository, are your organization's to support. See [About This Template](#about
 
 ## License
 
-This template is released under the [MIT License](LICENSE).
+This template is released under the [BSD 3-Clause License](LICENSE).
